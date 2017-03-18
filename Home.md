@@ -9,3 +9,4 @@ Grace à elle vous pourrez :
 * Ajouter, éditer, supprimer des transactions
 * Ajouter, éditer, supprimer des opérations
 * Un comparatif des tarifs des prestataires de bourse en ligne pour 2017
+![](https://github.com/xavouille38/XLPortfolio/blob/master/XLPortfolio/WIKI/Portfolio.png)
